@@ -5,8 +5,8 @@ int main() {
     ptr = &vector[0]; 
     //printf("%p", ptr);
     for (int i = 0; i < 5; i++) {
-        printf("%d ", vector[i]);
-        printf("%d\n",ptr+i);
+        printf("vector[%d] %d ",i, vector[i]);
+        printf("%d\n",*(ptr++));
     }
 
     return 0;
